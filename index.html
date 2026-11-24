@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal academic webpage for CSI205TC Networking and Distributed Computing — deployed on GitHub Pages." />
+  <title>Lewis Hermes | CSI205TC Personal Webpage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Hermes9186<span class="brand-muted">.github.io</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#network">Network Inspector</a>
+        <a href="#protocols">Protocol Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">
+        <span id="theme-icon">☀</span>
+        <span id="theme-label">Light</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge">CSI205TC · Networking &amp; Distributed Computing</div>
+          <h1>Hello, I'm <span class="accent">Lewis Hermes</span>.</h1>
+          <p class="lead">
+            Undergraduate student at the <strong>Academy of AIAT, Xi'an Jiaotong-Liverpool University (XJTLU)</strong>.
+            This personal site is hosted on <strong>GitHub Pages</strong> and serves as the live target for
+            DNS, ICMP, routing, TCP/TLS, and HTTP/HTTPS network analysis.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#network">Inspect Live Connection</a>
+            <a class="btn btn-secondary" href="#projects">View Coursework</a>
+          </div>
+          <div class="meta-strip">
+            <div class="meta-item">
+              <span class="meta-label">Host Domain</span>
+              <span class="meta-value" id="meta-host">hermes9186.github.io</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Protocol</span>
+              <span class="meta-value" id="meta-protocol">HTTPS</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Deployment</span>
+              <span class="meta-value">GitHub Pages (Fastly CDN)</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="terminal-card" aria-label="System Profile Summary">
+          <div class="terminal-bar">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">profile@hermes9186.github.io</span>
+          </div>
+          <pre class="terminal-body"><code><span class="t-prompt">$</span> whoami
+lewis-hermes (XJTLU Academy of AIAT)
+
+<span class="t-prompt">$</span> cat focus_areas.json
+{
+  "module": "CSI205TC",
+  "interests": [
+    "Computer Networks &amp; Protocols",
+    "Distributed Systems (Hadoop / Spark)",
+    "Socket Programming (TCP / UDP)",
+    "Machine Learning at Scale"
+  ],
+  "hosting": "GitHub Pages (Anycast IPv4/IPv6)"
+}
+
+<span class="t-prompt">$</span> status --site
+<span class="t-ok">● ONLINE</span>  TLS/HTTPS Enabled</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Skills -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>About &amp; Technical Focus</h2>
+          <p>Core concepts explored across networking protocols, distributed data processing, and cloud-scale ML.</p>
+        </div>
+        <div class="card-grid three-col">
+          <article class="card">
+            <h3>Network Communication</h3>
+            <p>
+              Hands-on implementation of transport-layer socket applications over TCP and UDP, packet capture with
+              Wireshark, and end-to-end latency, jitter, and routing diagnostics.
+            </p>
+            <ul class="tag-list">
+              <li>Python Sockets</li>
+              <li>TCP / UDP</li>
+              <li>Wireshark</li>
+              <li>DNS / TLS</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Distributed Computing</h3>
+            <p>
+              Designing parallel data processing workflows from first principles in standard Python MapReduce
+              as well as production frameworks like Apache Hadoop and Apache Spark.
+            </p>
+            <ul class="tag-list">
+              <li>MapReduce</li>
+              <li>Hadoop HDFS</li>
+              <li>Apache Spark</li>
+              <li>PySpark</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Machine Learning &amp; Web</h3>
+            <p>
+              Building scalable end-to-end machine learning pipelines with Spark MLlib alongside clean,
+              standards-compliant static web applications deployed via CI/CD on GitHub Pages.
+            </p>
+            <ul class="tag-list">
+              <li>Spark MLlib</li>
+              <li>HTML5 / CSS3</li>
+              <li>JavaScript</li>
+              <li>GitHub Pages</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coursework Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>CSI205TC Coursework Modules</h2>
+          <p>Five integrated engineering tasks spanning socket programming, web networking, and distributed analytics.</p>
+        </div>
+        <div class="card-grid two-col">
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="pill">Question 1</span>
+              <span class="score">20 Marks</span>
+            </div>
+            <h3>TCP vs. UDP Video Streaming</h3>
+            <p>
+              Custom Python socket video streaming server and client comparing reliable TCP framing against
+              MTU-safe 1400-byte UDP packetization under paced (30 FPS) and burst workloads.
+            </p>
+          </article>
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="pill pill-active">Question 2 · Live</span>
+              <span class="score">20 Marks</span>
+            </div>
+            <h3>GitHub.io Webpage &amp; Network Analysis</h3>
+            <p>
+              Static personal portfolio deployed to <code>hermes9186.github.io</code>, verified using
+              <code>nslookup</code>, <code>ping</code>, <code>tracert</code>, Browser DevTools, and Wireshark.
+            </p>
+          </article>
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="pill">Question 3</span>
+              <span class="score">10 Marks</span>
+            </div>
+            <h3>Pure Python MapReduce</h3>
+            <p>
+              From-scratch Map, Shuffle/Sort, and Reduce pipeline implemented strictly with the Python standard
+              library for multi-file word frequency counting.
+            </p>
+          </article>
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="pill">Question 4 &amp; 5</span>
+              <span class="score">50 Marks</span>
+            </div>
+            <h3>Hadoop vs. Spark &amp; Spark MLlib</h3>
+            <p>
+              Comparative word-count benchmarking between Hadoop MapReduce and Apache Spark on a shared dataset,
+              followed by an end-to-end machine learning workflow in Spark MLlib.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Browser Network Inspector -->
+    <section id="network" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Live Client-Side Network Timing</h2>
+          <p>
+            Captured directly from your browser's <code>PerformanceNavigationTiming</code> API for the current page load.
+          </p>
+        </div>
+        <div class="metrics-grid" id="timing-grid">
+          <div class="metric-card">
+            <span class="metric-title">DNS Lookup</span>
+            <span class="metric-value" id="metric-dns">-- ms</span>
+            <span class="metric-sub">domainLookupEnd − Start</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-title">TCP + TLS Handshake</span>
+            <span class="metric-value" id="metric-tcp">-- ms</span>
+            <span class="metric-sub">connectEnd − connectStart</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-title">Time to First Byte (TTFB)</span>
+            <span class="metric-value" id="metric-ttfb">-- ms</span>
+            <span class="metric-sub">responseStart − requestStart</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-title">DOM Content Loaded</span>
+            <span class="metric-value" id="metric-dom">-- ms</span>
+            <span class="metric-sub">domContentLoadedEventEnd</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-title">Negotiated Protocol</span>
+            <span class="metric-value" id="metric-proto">--</span>
+            <span class="metric-sub">nextHopProtocol (ALPN)</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-title">Transfer Size</span>
+            <span class="metric-value" id="metric-size">-- KB</span>
+            <span class="metric-sub">Encoded document bytes</span>
+          </div>
+        </div>
+        <div class="inspector-actions">
+          <button id="refresh-timing" class="btn btn-secondary" type="button">Refresh Timing Snapshot</button>
+          <span class="inspector-note" id="timing-note">Waiting for page load completion...</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Protocol Stack Reference -->
+    <section id="protocols" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Protocols Observed When Visiting This Page</h2>
+          <p>Click any layer below to view its role during a typical HTTPS request to GitHub Pages.</p>
+        </div>
+        <div class="protocol-tabs" role="tablist" aria-label="Network Protocol Layers">
+          <button class="proto-tab active" data-proto="dns" role="tab" aria-selected="true">1. DNS (UDP/53)</button>
+          <button class="proto-tab" data-proto="tcp" role="tab" aria-selected="false">2. TCP (Port 443)</button>
+          <button class="proto-tab" data-proto="tls" role="tab" aria-selected="false">3. TLS 1.2 / 1.3</button>
+          <button class="proto-tab" data-proto="https" role="tab" aria-selected="false">4. HTTP/2 over HTTPS</button>
+        </div>
+        <div class="card protocol-detail" id="proto-detail">
+          <h3 id="proto-title">DNS — Domain Name Resolution</h3>
+          <p id="proto-desc">
+            Resolves <code>hermes9186.github.io</code> into GitHub Pages Fastly Anycast IPv4 addresses
+            (<code>185.199.108.153</code> – <code>185.199.111.153</code>) and IPv6 addresses
+            (<code>2606:50c0:8000::153</code> – <code>2606:50c0:8003::153</code>) before any TCP socket can open.
+          </p>
+          <div class="proto-filter">
+            <span>Wireshark Display Filter:</span>
+            <code id="proto-filter-code">dns &amp;&amp; dns.qry.name contains "github.io"</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Links -->
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <div>
+          <h2>Repository &amp; Verification</h2>
+          <p>
+            Source code for this site is hosted publicly on GitHub and deployed automatically from the
+            <code>main</code> branch via GitHub Pages.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="https://github.com/Hermes9186/Hermes9186.github.io" target="_blank" rel="noopener noreferrer">
+            GitHub Repository
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/Hermes9186" target="_blank" rel="noopener noreferrer">
+            GitHub Profile
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Lewis Hermes · CSI205TC Networking &amp; Distributed Computing</span>
+      <span>Academy of AIAT · Xi'an Jiaotong-Liverpool University</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
